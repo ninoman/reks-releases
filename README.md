@@ -16,8 +16,8 @@ Pioneer DJ / AlphaTheta players.
 </div>
 
 > [!WARNING]
-> **Pre-alpha. No USB export has been tested on a real CDJ yet.**
-> Don't take a reks stick to a gig without a backup stick made another way.
+> **Pre-alpha.** USB export has been tested on a CDJ-3000 (firmware 3.22),
+> but it's still young: take a backup stick made another way to every gig.
 
 ## What it does
 
