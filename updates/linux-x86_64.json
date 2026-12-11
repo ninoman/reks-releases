@@ -1,0 +1,19 @@
+{
+  "version": "0.13.1",
+  "notes": "Early developer build. macOS and Windows will warn the first time you install it,\nbecause it is not signed yet. Later versions install from inside reks.\nUSB exports tested on a CDJ-3000 only; other players are not tested yet.\n\n\n\n\nNo user-facing changes; new installers only.",
+  "pub_date": "2026-12-11T07:06:19.469Z",
+  "platforms": {
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M1JySGdML0JScnZ5SXc1cWwyRkdJd1NWYUZhUEp5YmJuSDI4UW5XSFNVclJjOGUvV2EvTGFtSkdSODlmNjUrVzFXbmhNNDU0Mi9rdVZWc2EzdTBYM3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTcyNzcwCWZpbGU6cmVrc18wLjEzLjFfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEzLjEKaWVNVXpheUxkdXhRd2NuUjdXU3JpdUgreGlodlVWcWN5anorR04yak1KM2ROUklWU3RCSTQ3SklwK3FFeUVtc2hMYnM5bS82a3FKb2tCNkREL2M4QkE9PQo=",
+      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/864173701"
+    },
+    "linux-x86_64-appimage": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M1JySGdML0JScnZ5SXc1cWwyRkdJd1NWYUZhUEp5YmJuSDI4UW5XSFNVclJjOGUvV2EvTGFtSkdSODlmNjUrVzFXbmhNNDU0Mi9rdVZWc2EzdTBYM3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTcyNzcwCWZpbGU6cmVrc18wLjEzLjFfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEzLjEKaWVNVXpheUxkdXhRd2NuUjdXU3JpdUgreGlodlVWcWN5anorR04yak1KM2ROUklWU3RCSTQ3SklwK3FFeUVtc2hMYnM5bS82a3FKb2tCNkREL2M4QkE9PQo=",
+      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/864173701"
+    },
+    "linux-x86_64-deb": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M1c1a24vWTNsYk5DYk9QZlFRM2RYTDVuNnpXV0gra25nTjZrUjN3bGVxSnRLUUlFdjF4ZE5HZy9JUG9RandLVGFhNEErQ2J5d3k5TTdUdFJISmY2dXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTcyNzcwCWZpbGU6cmVrc18wLjEzLjFfYW1kNjQuZGViCXZlcnNpb246MC4xMy4xCnV2MmtBREV2bXQ3OFcrY0hYTVBvWVp3SkdhKy9wV1A0bFpMREZEYUhrMjJDNTJnYzFMeDFlcHdJMzFRbmlwclhLbXNtWEtWWGt6d1BqT1pQKy9CaEN3PT0K",
+      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/864173523"
+    }
+  }
+}

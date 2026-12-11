@@ -1,0 +1,15 @@
+{
+  "version": "0.13.1",
+  "notes": "Early developer build. macOS and Windows will warn the first time you install it,\nbecause it is not signed yet. Later versions install from inside reks.\nUSB exports tested on a CDJ-3000 only; other players are not tested yet.\n\n\n\n\nNo user-facing changes; new installers only.",
+  "pub_date": "2026-12-11T07:06:19.469Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M2JQSWZPUE95ZXA5U1AxTmtNM0oxYjZzNWNuT1lkclZKdFFuSTl1MC9wT2tDNmVjV3A1eUlMMWJ3L1R2VVFkWmpON01McWZ3V1BpNm5ZN25UR2lIWEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTcyMzUxCWZpbGU6cmVrc18wLjEzLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTMuMQp2NzlTZng2Rk5tL2htY0s3emt1UTdkKzNNaXpLMXkrOEplSkY2MG84dWQwd2FSTTFrOHM5UldOZjI1bFo2MTVGdnNQSjlyRlQ5Q2UzTnMvekZkdDJBQT09Cg==",
+      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/864151063"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M2JQSWZPUE95ZXA5U1AxTmtNM0oxYjZzNWNuT1lkclZKdFFuSTl1MC9wT2tDNmVjV3A1eUlMMWJ3L1R2VVFkWmpON01McWZ3V1BpNm5ZN25UR2lIWEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTcyMzUxCWZpbGU6cmVrc18wLjEzLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTMuMQp2NzlTZng2Rk5tL2htY0s3emt1UTdkKzNNaXpLMXkrOEplSkY2MG84dWQwd2FSTTFrOHM5UldOZjI1bFo2MTVGdnNQSjlyRlQ5Q2UzTnMvekZkdDJBQT09Cg==",
+      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/864151063"
+    }
+  }
+}

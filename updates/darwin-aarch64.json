@@ -1,0 +1,15 @@
+{
+  "version": "0.13.1",
+  "notes": "Early developer build. macOS and Windows will warn the first time you install it,\nbecause it is not signed yet. Later versions install from inside reks.\nUSB exports tested on a CDJ-3000 only; other players are not tested yet.\n\n\n\n\nNo user-facing changes; new installers only.",
+  "pub_date": "2026-12-11T07:06:19.469Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M1oyYlJ3NDhZK3ZEaVVmM0NEaTUvTE1JaFYva2FWaktsRkR0VnJtb1UrWlBOZjYrNUc4OHIvbWw3OTJ3R0pvbHMzY2ROOExVeEc4L3l6STRLKzk4TGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTcyMTE2CWZpbGU6cmVrcy5hcHAudGFyLmd6CXZlcnNpb246MC4xMy4xCnBvWllyM2RCQkFHYjkrUVpBYzVNMThyT0ZMQ0JpUGhtY0d2RkZzcnVsalRyVmlhM0JGS2NxYkUwcVRCdWtLdlBXTGd2cnk2SzhHRmprZTNIa2EwZEN3PT0K",
+      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/864139911"
+    },
+    "darwin-aarch64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M1oyYlJ3NDhZK3ZEaVVmM0NEaTUvTE1JaFYva2FWaktsRkR0VnJtb1UrWlBOZjYrNUc4OHIvbWw3OTJ3R0pvbHMzY2ROOExVeEc4L3l6STRLKzk4TGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTcyMTE2CWZpbGU6cmVrcy5hcHAudGFyLmd6CXZlcnNpb246MC4xMy4xCnBvWllyM2RCQkFHYjkrUVpBYzVNMThyT0ZMQ0JpUGhtY0d2RkZzcnVsalRyVmlhM0JGS2NxYkUwcVRCdWtLdlBXTGd2cnk2SzhHRmprZTNIa2EwZEN3PT0K",
+      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/864139911"
+    }
+  }
+}

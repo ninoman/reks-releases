@@ -57,6 +57,12 @@ Pioneer DJ / AlphaTheta players.
 ## Download
 
 <!-- downloads:start -->
+| System | Version | Download |
+| --- | --- | --- |
+| macOS, Apple Silicon | 0.13.1 | [dmg](https://github.com/ninoman/reks-releases/releases/download/v0.13.1/reks_0.13.1_aarch64.dmg) |
+| macOS, Intel | 0.13.1 | [dmg](https://github.com/ninoman/reks-releases/releases/download/v0.13.1/reks_0.13.1_x64.dmg) |
+| Windows 10/11 | 0.13.1 | [installer](https://github.com/ninoman/reks-releases/releases/download/v0.13.1/reks_0.13.1_x64-setup.exe) |
+| Linux | 0.13.1 | [AppImage](https://github.com/ninoman/reks-releases/releases/download/v0.13.1/reks_0.13.1_amd64.AppImage) · [deb](https://github.com/ninoman/reks-releases/releases/download/v0.13.1/reks_0.13.1_amd64.deb) |
 <!-- downloads:end -->
 
 Once installed, reks offers new versions itself (Settings → About to check by

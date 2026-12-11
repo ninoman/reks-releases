@@ -1,0 +1,15 @@
+{
+  "version": "0.13.1",
+  "notes": "Early developer build. macOS and Windows will warn the first time you install it,\nbecause it is not signed yet. Later versions install from inside reks.\nUSB exports tested on a CDJ-3000 only; other players are not tested yet.\n\n\n\n\nNo user-facing changes; new installers only.",
+  "pub_date": "2026-12-11T07:06:19.469Z",
+  "platforms": {
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M1loSUhhWmszSEs1elNyZnJ1dWFNQzBhU2wwTmpaNVFacGNjSlNVTHFnTWRWcFNlRXJxQ256MjQ0WG1jb2szTSt5bDQyZldiQ2Z4TEdvZkVWZU40UXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTcyMTAzCWZpbGU6cmVrcy5hcHAudGFyLmd6CXZlcnNpb246MC4xMy4xCjBoWmwyUlU4SGRFaGhlczlvZUlwUkhmVDhrb0RmMkVJaEZCWm1rMGhkV0FGSGtocGRRNWxobXZBeXUydTArUlZIaGRMeHl2N2lCL3M1WVB5YTlOZ0FBPT0K",
+      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/864139368"
+    },
+    "darwin-x86_64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M1loSUhhWmszSEs1elNyZnJ1dWFNQzBhU2wwTmpaNVFacGNjSlNVTHFnTWRWcFNlRXJxQ256MjQ0WG1jb2szTSt5bDQyZldiQ2Z4TEdvZkVWZU40UXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTcyMTAzCWZpbGU6cmVrcy5hcHAudGFyLmd6CXZlcnNpb246MC4xMy4xCjBoWmwyUlU4SGRFaGhlczlvZUlwUkhmVDhrb0RmMkVJaEZCWm1rMGhkV0FGSGtocGRRNWxobXZBeXUydTArUlZIaGRMeHl2N2lCL3M1WVB5YTlOZ0FBPT0K",
+      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/864139368"
+    }
+  }
+}
