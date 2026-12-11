@@ -1,0 +1,42 @@
+# Copy to .github/workflows/ in ninoman/reks-releases, with sync-downloads.mjs at its root
+# (reks docs/releasing.md#updates). Publishing a release is what moves each OS's "latest";
+# drafts trigger nothing and are ignored by the script.
+name: Sync downloads
+
+on:
+  release:
+    types: [published, unpublished, edited, deleted]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-downloads
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # main, not the release's tag, which is what the event checks out by default.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - run: node sync-downloads.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Commit what changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          [ ! -d updates ] || git add updates
+          git diff --cached --quiet || { git commit -m "Update downloads"; git push; }

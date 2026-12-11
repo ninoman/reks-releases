@@ -56,15 +56,8 @@ Pioneer DJ / AlphaTheta players.
 
 ## Download
 
-Grab the file for your system from the
-**[latest release](https://github.com/ninoman/reks-releases/releases/latest)**:
-
-| System | File |
-| --- | --- |
-| macOS, Apple Silicon | `reks_<version>_aarch64.dmg` |
-| macOS, Intel | `reks_<version>_x64.dmg` |
-| Windows 10/11 | `reks_<version>_x64-setup.exe` |
-| Linux | `reks_<version>_amd64.AppImage` or `.deb` |
+<!-- downloads:start -->
+<!-- downloads:end -->
 
 Once installed, reks offers new versions itself (Settings → About to check by
 hand). Ignore the `.sig`, `.tar.gz` and `latest.json` files; the updater uses
