@@ -1,15 +1,15 @@
 {
-  "version": "0.13.1",
-  "notes": "Early developer build. macOS and Windows will warn the first time you install it,\nbecause it is not signed yet. Later versions install from inside reks.\nUSB exports tested on a CDJ-3000 only; other players are not tested yet.\n\n\n\n\nNo user-facing changes; new installers only.",
-  "pub_date": "2026-12-11T07:06:19.469Z",
+  "version": "0.14.0",
+  "notes": "Early developer build. macOS and Windows will warn the first time you install it,\nbecause it is not signed yet. Later versions install from inside reks.\nUSB exports tested on a CDJ-3000 only; other players are not tested yet.\n\nThis release is for macOS only. On Windows and Linux, keep your current version; these changes come with the next release for your system.\n\n\n### Features\n\n- HI MID and LO MID cuts are wider than their boosts, like the Xone:92\n- Drop files from Finder onto a playlist to add them to it\n\n### Fixes\n\n- The mixer no longer runs under the deck divider at its smallest height",
+  "pub_date": "2026-12-15T16:52:30.961Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M1loSUhhWmszSEs1elNyZnJ1dWFNQzBhU2wwTmpaNVFacGNjSlNVTHFnTWRWcFNlRXJxQ256MjQ0WG1jb2szTSt5bDQyZldiQ2Z4TEdvZkVWZU40UXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTcyMTAzCWZpbGU6cmVrcy5hcHAudGFyLmd6CXZlcnNpb246MC4xMy4xCjBoWmwyUlU4SGRFaGhlczlvZUlwUkhmVDhrb0RmMkVJaEZCWm1rMGhkV0FGSGtocGRRNWxobXZBeXUydTArUlZIaGRMeHl2N2lCL3M1WVB5YTlOZ0FBPT0K",
-      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/864139368"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M1haWWdhVzI4MGlrUXhMYlpoWEFROUw4NjBDTHF0dDNIdnNoMEZsNU9nWjhDc0k5cTZqVThSaWRzRVlXcUtROUdXUkU1VS9zamRUMmtMNy9ZdndVa1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUzMzE1CWZpbGU6cmVrcy5hcHAudGFyLmd6CXZlcnNpb246MC4xNC4wClRORDJZb1R0SlFzMnE2cml6QUw5US9WYndiNE4wRUFsRzh3bTdKS1VHRTBCRllaREYyVHl2a2dTWDVoWkgxM2hzM0dBaDVDMjVyQ0FscFlXMG50NUFnPT0K",
+      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/886127087"
     },
     "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M1loSUhhWmszSEs1elNyZnJ1dWFNQzBhU2wwTmpaNVFacGNjSlNVTHFnTWRWcFNlRXJxQ256MjQ0WG1jb2szTSt5bDQyZldiQ2Z4TEdvZkVWZU40UXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTcyMTAzCWZpbGU6cmVrcy5hcHAudGFyLmd6CXZlcnNpb246MC4xMy4xCjBoWmwyUlU4SGRFaGhlczlvZUlwUkhmVDhrb0RmMkVJaEZCWm1rMGhkV0FGSGtocGRRNWxobXZBeXUydTArUlZIaGRMeHl2N2lCL3M1WVB5YTlOZ0FBPT0K",
-      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/864139368"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M1haWWdhVzI4MGlrUXhMYlpoWEFROUw4NjBDTHF0dDNIdnNoMEZsNU9nWjhDc0k5cTZqVThSaWRzRVlXcUtROUdXUkU1VS9zamRUMmtMNy9ZdndVa1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUzMzE1CWZpbGU6cmVrcy5hcHAudGFyLmd6CXZlcnNpb246MC4xNC4wClRORDJZb1R0SlFzMnE2cml6QUw5US9WYndiNE4wRUFsRzh3bTdKS1VHRTBCRllaREYyVHl2a2dTWDVoWkgxM2hzM0dBaDVDMjVyQ0FscFlXMG50NUFnPT0K",
+      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/886127087"
     }
   }
 }
