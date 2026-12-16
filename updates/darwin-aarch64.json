@@ -1,15 +1,15 @@
 {
-  "version": "0.14.0",
-  "notes": "Early developer build. macOS and Windows will warn the first time you install it,\nbecause it is not signed yet. Later versions install from inside reks.\nUSB exports tested on a CDJ-3000 only; other players are not tested yet.\n\nThis release is for macOS only. On Windows and Linux, keep your current version; these changes come with the next release for your system.\n\n\n### Features\n\n- HI MID and LO MID cuts are wider than their boosts, like the Xone:92\n- Drop files from Finder onto a playlist to add them to it\n\n### Fixes\n\n- The mixer no longer runs under the deck divider at its smallest height",
-  "pub_date": "2026-12-15T16:52:30.961Z",
+  "version": "0.15.0",
+  "notes": "Early developer build. macOS and Windows will warn the first time you install it,\nbecause it is not signed yet. Later versions install from inside reks.\nUSB exports tested on a CDJ-3000 only; other players are not tested yet.\n\nThis release is for macOS only. On Windows and Linux, keep your current version; these changes come with the next release for your system.\n\n\n### Features\n\n- The app is now called Thrill, with the new 3LL logo and icons\n- The sidebar remembers which sections and folders are open\n\n### Fixes\n\n- DDJ-400 jog nudge bends gently, like the nudge buttons",
+  "pub_date": "2026-12-16T13:22:53.185Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M1NxcmQzajNZTEE3d0JvaWVxblhlTmMxUTg2SDQ5a1ZIZjMyNUdYWjI2T2QyN0t5TlZqMFhwbXRFcWNJaEpvTllwOUFlVU44WDVnSHBMRENkSFRiNUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUzNTQxCWZpbGU6cmVrcy5hcHAudGFyLmd6CXZlcnNpb246MC4xNC4wCmRiT0hSUXNVV1BUVWVXT1Jwa201MC9aTG9MY3U1MWdHR21wZzJKNWVpa2FFeStxZmU5R0RwQzhMcE15KzZ6eVBZeFAzMHJEVkNEeUNibnJzVTF0RURBPT0K",
-      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/886141954"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M2NOWHhmT1UweXFCWUZQekNYbGZZT2UxK0JaRU5BdytFL0Z4b1RxdkVKQXo0VmYxU2JLYjI2cnRQNURkZUpnNTZhUDc3cG9hQnhEWDM5aE1TYXIyeXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI3MzU5CWZpbGU6VGhyaWxsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjE1LjAKczJkUExrQmpwRTQ0Vm1JanErK0RYZ0VMYXBPZ1F0UHVkc1V6YWJCOWNqVVMyUE1EcHBmR2czRXIrNng0b0MrRlk4S0s1bThYMGg0RGhMSWR1S1BaQkE9PQo=",
+      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/890587177"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M1NxcmQzajNZTEE3d0JvaWVxblhlTmMxUTg2SDQ5a1ZIZjMyNUdYWjI2T2QyN0t5TlZqMFhwbXRFcWNJaEpvTllwOUFlVU44WDVnSHBMRENkSFRiNUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUzNTQxCWZpbGU6cmVrcy5hcHAudGFyLmd6CXZlcnNpb246MC4xNC4wCmRiT0hSUXNVV1BUVWVXT1Jwa201MC9aTG9MY3U1MWdHR21wZzJKNWVpa2FFeStxZmU5R0RwQzhMcE15KzZ6eVBZeFAzMHJEVkNEeUNibnJzVTF0RURBPT0K",
-      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/886141954"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M2NOWHhmT1UweXFCWUZQekNYbGZZT2UxK0JaRU5BdytFL0Z4b1RxdkVKQXo0VmYxU2JLYjI2cnRQNURkZUpnNTZhUDc3cG9hQnhEWDM5aE1TYXIyeXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI3MzU5CWZpbGU6VGhyaWxsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjE1LjAKczJkUExrQmpwRTQ0Vm1JanErK0RYZ0VMYXBPZ1F0UHVkc1V6YWJCOWNqVVMyUE1EcHBmR2czRXIrNng0b0MrRlk4S0s1bThYMGg0RGhMSWR1S1BaQkE9PQo=",
+      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/890587177"
     }
   }
 }
