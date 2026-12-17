@@ -59,8 +59,8 @@ Pioneer DJ / AlphaTheta players.
 <!-- downloads:start -->
 | System | Version | Download |
 | --- | --- | --- |
-| macOS, Apple Silicon | 0.15.0 | [dmg](https://github.com/ninoman/reks-releases/releases/download/v0.15.0/Thrill_0.15.0_aarch64.dmg) |
-| macOS, Intel | 0.15.0 | [dmg](https://github.com/ninoman/reks-releases/releases/download/v0.15.0/Thrill_0.15.0_x64.dmg) |
+| macOS, Apple Silicon | 0.16.0 | [dmg](https://github.com/ninoman/reks-releases/releases/download/v0.16.0/Thrill_0.16.0_aarch64.dmg) |
+| macOS, Intel | 0.16.0 | [dmg](https://github.com/ninoman/reks-releases/releases/download/v0.16.0/Thrill_0.16.0_x64.dmg) |
 | Windows 10/11 | 0.13.1 | [installer](https://github.com/ninoman/reks-releases/releases/download/v0.13.1/reks_0.13.1_x64-setup.exe) |
 | Linux | 0.13.1 | [AppImage](https://github.com/ninoman/reks-releases/releases/download/v0.13.1/reks_0.13.1_amd64.AppImage) · [deb](https://github.com/ninoman/reks-releases/releases/download/v0.13.1/reks_0.13.1_amd64.deb) |
 <!-- downloads:end -->
