@@ -1,15 +1,15 @@
 {
-  "version": "0.16.0",
-  "notes": "Early developer build. macOS and Windows will warn the first time you install it,\nbecause it is not signed yet. Later versions install from inside Thrill.\nUSB exports tested on a CDJ-3000 only; other players are not tested yet.\n\nThis release is for macOS only. On Windows and Linux, keep your current version; these changes come with the next release for your system.\n\n\n### Features\n\n- Find similar tracks from a track's context menu\n- Drag a track from a deck onto a playlist\n- Hot cues set during a loop save the loop\n- Similar tracks view in the sidebar, following the master deck\n- DDJ-400 Shift + jog searches in beat steps\n- Every tooltip uses our compact, dark Tooltip\n- On macOS an app updated in place renames itself from reks.app to Thrill.app\n\n### Fixes\n\n- Quantised hot cues fire on the next beat\n- 3-band EQ cuts gently near noon, like a DJM\n- Quitting before start-up finishes no longer crashes",
-  "pub_date": "2026-12-17T16:42:01.541Z",
+  "version": "0.17.0",
+  "notes": "Early developer build. macOS and Windows will warn the first time you install it,\nbecause it is not signed yet. Later versions install from inside Thrill.\nUSB exports tested on a CDJ-3000 only; other players are not tested yet.\n\nThis release is for macOS only. On Windows and Linux, keep your current version; these changes come with the next release for your system.\n\n\n### Features\n\n- Auto-fill missing artwork, label, year and genre of new tracks from Discogs\n- Connect an AI assistant over MCP to read your library and, if you allow it, edit it\n- Settings grouped into clearer tabs, backups last\n\n### Fixes\n\n- Every new playlist, smart playlist or folder goes to the top of its parent",
+  "pub_date": "2026-12-19T18:02:54.387Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M2RLU09LS0x5dFhmMTI4d21tSHA3bUlyN2cxNlViMTJNc0dNYnBPbmtaU0d1bG82dG5kSUpJYXlLOGNzME5HcHhXWUdBK2RVdTZLMTZoUlVsd0dNSmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI1Njk4CWZpbGU6VGhyaWxsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjE2LjAKZFRMNTZaS1ZKUjdTbk9SdXdGR3dFMzVmRGZvenJGVjk1VVFOZGNsM3piZ3IzSWFzUDcvYzVmQ2VmSHJVUFRsQmhoRXRZM0xxUmkxZE9Qb2FkODlaQUE9PQo=",
-      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/896769285"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M2F6TkpRTDl3L201QWk0UXBDMkFXR1ozLzk0amkzNVd1ckRqdUM5Uks5RHV1NnJnRXlpdTgrV0VkcnY3Myt4MElVMUpHdkUySEZFcm5MVjJ6OW0weEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzAzMDU2CWZpbGU6VGhyaWxsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjE3LjAKcm0ySlJ2T3VtbEZ5ZFVVUUVWblp5cko1aXhZSjZuVXUyckI2UUh1VjdMVnkzSHNnNFJlSnord3ZxYVBMNHFXc0hZZ0hsTzdna0ExVksycGkvRHk5Q3c9PQo=",
+      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/907064996"
     },
     "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M2RLU09LS0x5dFhmMTI4d21tSHA3bUlyN2cxNlViMTJNc0dNYnBPbmtaU0d1bG82dG5kSUpJYXlLOGNzME5HcHhXWUdBK2RVdTZLMTZoUlVsd0dNSmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTI1Njk4CWZpbGU6VGhyaWxsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjE2LjAKZFRMNTZaS1ZKUjdTbk9SdXdGR3dFMzVmRGZvenJGVjk1VVFOZGNsM3piZ3IzSWFzUDcvYzVmQ2VmSHJVUFRsQmhoRXRZM0xxUmkxZE9Qb2FkODlaQUE9PQo=",
-      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/896769285"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkRWSUJLa2h5M2F6TkpRTDl3L201QWk0UXBDMkFXR1ozLzk0amkzNVd1ckRqdUM5Uks5RHV1NnJnRXlpdTgrV0VkcnY3Myt4MElVMUpHdkUySEZFcm5MVjJ6OW0weEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzAzMDU2CWZpbGU6VGhyaWxsLmFwcC50YXIuZ3oJdmVyc2lvbjowLjE3LjAKcm0ySlJ2T3VtbEZ5ZFVVUUVWblp5cko1aXhZSjZuVXUyckI2UUh1VjdMVnkzSHNnNFJlSnord3ZxYVBMNHFXc0hZZ0hsTzdna0ExVksycGkvRHk5Q3c9PQo=",
+      "url": "https://api.github.com/repos/ninoman/reks-releases/releases/assets/907064996"
     }
   }
 }
